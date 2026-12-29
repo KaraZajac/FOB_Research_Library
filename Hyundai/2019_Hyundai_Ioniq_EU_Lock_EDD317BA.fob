@@ -23,7 +23,7 @@
   "vehicle": {
     "year": 2019,
     "make": "Hyundai",
-    "model": "ioniq",
+    "model": "Ioniq",
     "region": "EU",
     "command": "Lock",
     "notes": null
